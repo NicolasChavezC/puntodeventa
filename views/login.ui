@@ -29,6 +29,9 @@
         <height>16777215</height>
        </size>
       </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(&quot;img/AbarrotesKakaroto.png&quot;)</string>
+      </property>
       <property name="frameShape">
        <enum>QFrame::StyledPanel</enum>
       </property>
@@ -109,7 +112,7 @@
         </widget>
        </item>
        <item>
-        <widget class="QLineEdit" name="lineEdit">
+        <widget class="QLineEdit" name="txt_username">
          <property name="minimumSize">
           <size>
            <width>0</width>
@@ -132,7 +135,7 @@
         </widget>
        </item>
        <item>
-        <widget class="QLineEdit" name="lineEdit_2">
+        <widget class="QLineEdit" name="txt_password">
          <property name="minimumSize">
           <size>
            <width>0</width>
